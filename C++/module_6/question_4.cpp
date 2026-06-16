@@ -5,7 +5,9 @@ void myround(double &i);
 
 int main()
 {
-  double j = 10.4; 
+  double j = 10.5;
+
+  std::cout << "Original value: " << j << "\n";
   myround(j);
 
   return 0;
@@ -14,6 +16,8 @@ int main()
 void myround(double &i)
 {
   double k = 0.0;
-  modf(i, &k);
-  std::cout << i << " " << k << "\n";
+  double frac = modf(i, &k);
+
+  if(frac > 0.5) ++k;
+  std::cout << "Rounded value: " << k << "\n";
 }
