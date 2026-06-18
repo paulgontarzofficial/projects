@@ -1,0 +1,7 @@
+Operator    Action
+&           AND
+|           OR
+^           Exclusive OR(XOR)
+~           One's Complement(NOT)
+>>          Shift right 
+<<          Shift Left
