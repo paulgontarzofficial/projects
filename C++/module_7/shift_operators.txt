@@ -1,0 +1,9 @@
+### Shifting the variable to the right.
+
+variable >> num-bits
+
+### Shifting the variable to the left
+
+variable << num-bits 
+
+

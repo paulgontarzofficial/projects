@@ -1,0 +1,23 @@
+1. Show how to declare an int variable called test that can't be changed by the program. Give it an initial value of 100.
+  - const int i = 100;
+
+2. The volatile specifier tells the compiler that a variable might be changed by forces outside the program. True or False?
+  - True
+
+3. In a multifile project, what specifier do you use to tell one file about a global variable declared in another file? 
+  - extern
+
+4. What is the most important attribute of a static local variable?
+  - Static variables are only known within the block of code they   are declared in. 
+
+5. Write a program that contains a function called counter(), which simply counts how many times it is called. Have it return the current count. 
+  - See count.cpp 
+
+6. Given this fragment, which variable would benefit most from being specified as register?
+  - x would benefit the most because it is the variable that is being accessed the most within the loop.
+
+7. How does & differ from &&?
+  - The "&" character is used for bitwise operations whereas the "&&" characters are used for true/false expressions. 
+
+8. What does this statement do? x *= 100;
+  - x = x * 100;
