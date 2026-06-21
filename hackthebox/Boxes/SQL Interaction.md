@@ -33,7 +33,7 @@ nxc mssql 192.168.31.126 -u administrator -p 'Ignite@987' -x ipconfig
 ```
 SELECT database(); – Identifies the database you are currently using.
 
-SHOW DATABASES;– Lists all available databases on the server.
+SELECT name FROM sys.databases;– Lists all available databases on the server.
 
 SHOW TABLES; – Lists all tables in the currently selected database.
 
@@ -41,5 +41,12 @@ SHOW COLUMNS FROM table_name; – Lists the columns, data types, and properties 
 
 SELECT host, user FROM mysql.user; – Lists all database user accounts
 
+```
+
+**Using msssqlclient.py**
+
+Basic Authentication using User:password
+```
+mssqlclient.py kevin:'iNa2we6haRj2gaw!'@10.129.17.17 
 ```
 

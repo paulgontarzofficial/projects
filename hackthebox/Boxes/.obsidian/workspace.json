@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Reverse Shells.md",
+                "file": "Boxes/Eighteen.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Reverse Shells"
+              "title": "Eighteen"
             }
           }
         ]
@@ -185,20 +185,29 @@
   },
   "active": "ea57c223403072ba",
   "lastOpenFiles": [
-    "Linux Enumeration.md",
-    "Reverse Shells.md",
+    "SQL Interaction.md",
+    "Boxes/Eighteen.md",
+    "BloodyAD.md",
+    "Boxes",
+    "Untitled.md",
+    "Inventory/VMkatz.md",
+    "Kerberos.md",
+    "Inventory",
+    "Bloodhound.md",
+    "badsuccessor.md",
+    "test.md",
+    "Windows Enumeration.md",
+    "Meterpreter.md",
     "Msfconsole and Msfvenom.md",
+    "Reverse Shells.md",
+    "NXC.md",
+    "Linux Enumeration.md",
     "Upgrading User Shell.md",
     "Using jq.md",
     "Dirbuster.md",
-    "SQL Interaction.md",
     "Web Enumeration.md",
     "Hashcat Examples.md",
-    "Meterpreter.md",
-    "Windows Enumeration.md",
-    "Untitled",
     "SMB Enumeration.md",
-    "Bloodhound.md",
     "Box Note Taking Structure.md",
     "EscapeTwo/Untitled.md",
     "EscapeTwo",
