@@ -1,0 +1,54 @@
+What is a constructor?
+  - A constructor initializes an object when it's created. It takes similar form to that of a function. 
+
+    class-name() {
+        // constructor code }
+
+What is the typical use case for a constructor?
+  - A constructor is primarily used to give initial values to the instance variables defined by the class, or to perform any other startup procedures required to create a fully formed object. 
+
+
+What is a destructor? 
+  - An object needs to be destroyed at some point, for example when the block of code is entered, a constructor is used, and when it's exited, it uses a destructor.
+
+Here is a simple constructor and destructor example: 
+
+#include <iostream>
+
+class MyClass {
+public:
+  int x;
+  MyClass(); // This is a constructor
+  ~MyClass(); // This is a destructor
+};
+
+MyClass::MyClass() {
+    x = 10;
+  }
+
+MyClass::~MyClass() {
+    std::cout << "Destructing...\n";
+}
+
+int main()
+{
+    MyClass ob1;
+    MyClass ob2;
+
+    std::cout << ob1.x << " " << ob2.x << "\n";
+
+    return 0;
+  }
+
+
+Parameterized Constructors
+
+MyClass::MyClass(int i) { x = i;}
+
+MyClass ob1 = MyClass(101);
+  - This creates a a MyClass object called ob1 and is assigned the value 101. 
+
+MyClass ob1(101);
+  - This is also the same thing as above just shorter. 
+
+

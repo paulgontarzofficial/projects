@@ -1,0 +1,37 @@
+class-name
+{
+    private data and functions
+    public:
+    public data and functions
+} object-list;
+
+class-name: This specifies the name of the class. Once you have declared a class, you are able to create objects where needed. 
+
+By default, all objects are considered private unless specified otherwise. 
+
+In order to make objects public, which means that those objects are accessible to the other parts of the program, you must use the public keyword. 
+
+Never put unlogical information together within the same class, this can make your code confusing and otherwise de-structures your code. 
+
+Example:
+
+class Vehicle {
+public:
+  int passengers;
+  int fuelcap;
+  int mpg;
+};
+
+This declares the class "Vehicle", with public objects int passengers, int fuelcap, ant int mpg.
+
+Once we have our class, we now need to create an instance variable within that class. 
+
+Vehicle minivan;
+
+This creates a vehicle object named minivan. If we would like to access these variables that were declared in the class then we use the dot operator (.). 
+  minivan.fuelcap = 16;
+
+
+
+
+
