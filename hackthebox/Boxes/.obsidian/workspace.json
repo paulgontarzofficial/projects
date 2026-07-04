@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "17e0307edc35d412",
+        "id": "76201a932c0ae531",
         "type": "tabs",
         "children": [
           {
-            "id": "b1ca14b91e4659b4",
+            "id": "9df3023143b08d48",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Boxes/Enigma - Linux.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Enigma - Linux"
             }
           }
         ]
@@ -179,16 +183,33 @@
       "bases:Create new base": false
     }
   },
-  "active": "fcc15bd4ff81aa42",
+  "active": "9df3023143b08d48",
   "lastOpenFiles": [
+    "Boxes/Eighteen.md",
     "Chisel.md",
+    "Boxes/Nibbles - Linux.md",
+    "Boxes/Return - Windows AD.md",
+    "Boxes/Sea - Linux.md",
+    "Boxes/Enigma - Linux.md",
+    "SQL Interaction.md",
+    "Pasted image 20260629142220.png",
+    "Upgrading User Shell.md",
+    "Reverse Shells.md",
+    "Pasted image 20260629102138.png",
+    "Pasted image 20260629101655.png",
+    "Pasted image 20260629100829.png",
+    "Pasted image 20260629100544.png",
+    "Pasted image 20260629100316.png",
+    "Pasted image 20260629100138.png",
+    "Pasted image 20260629100100.png",
+    "Pasted image 20260625165354.png",
+    "Pasted image 20260625165255.png",
+    "BloodyAD.md",
+    "Box Note Taking Structure.md",
     "Untitled.base",
     "badsuccessor.md",
     "NXC.md",
     "SharpSuccessor.md",
-    "BloodyAD.md",
-    "Boxes/Eighteen.md",
-    "SQL Interaction.md",
     "Boxes",
     "Inventory/VMkatz.md",
     "Kerberos.md",
@@ -198,17 +219,10 @@
     "Windows Enumeration.md",
     "Meterpreter.md",
     "Msfconsole and Msfvenom.md",
-    "Reverse Shells.md",
     "Linux Enumeration.md",
-    "Upgrading User Shell.md",
     "Using jq.md",
     "Dirbuster.md",
     "Web Enumeration.md",
-    "Hashcat Examples.md",
-    "SMB Enumeration.md",
-    "Box Note Taking Structure.md",
-    "EscapeTwo/Untitled.md",
-    "EscapeTwo",
-    "Welcome.md"
+    "EscapeTwo"
   ]
 }

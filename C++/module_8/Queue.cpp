@@ -22,7 +22,7 @@ class Queue {
         return;
       }
       putloc++;
-      q[putloc] = ch;
+      q[putloc] = c;
     }
 
     char get() {
@@ -34,7 +34,7 @@ class Queue {
       getloc++;
       return q[getloc];
     }
-}
+};
 
 int main()
 {

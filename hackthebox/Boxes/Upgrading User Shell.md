@@ -5,4 +5,4 @@ This is all done on the target machine once we have established a shell.
   Then:
   Ctrl+Z
   stty raw -echo; fg
-  export TERM=xterm
+  
