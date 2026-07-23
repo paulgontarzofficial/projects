@@ -1,0 +1,30 @@
+What are inline functions? 
+  - An inline function is a function that is expanded at the point at which it is invoked. 
+
+Why do inline functions exist?
+  - Every time a function is called, instructions need to be executed for setting up the function call, such as pushing arguments on to the stack and to return from the function. When an inline function is used, no such overhead exists which increases the overall speed of your program. 
+
+You are able to create an inline function one of two ways: 
+
+1. 
+
+class Cl {
+    int x;
+    public:
+      int get_i();
+      void put_i(int j);
+  };
+
+  inline int get_i()
+  {
+    return i;    
+  }
+
+  inline void put_i(int j)
+  {
+      i = j;
+  }
+
+- Notice how we declared the functions within the class and we request for that function to be inline outside of the class. 
+
+
