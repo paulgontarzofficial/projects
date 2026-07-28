@@ -1,0 +1,3 @@
+Chat client 
+  - Research web sockets in either C or Python
+  

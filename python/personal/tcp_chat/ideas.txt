@@ -1,0 +1,6 @@
+- Let's try to create a time stamp to when the message was sent and received. 
+- Add a welcome message to the client showing the time at which a connection was created. 
+- Add default values for IP and Port values using argparse. 
+- Let's try to make a feature for when the server is not started, if we want to implement a sleep timer to users who are waiting to get into the chat to retry once every certain amount of seconds. 
+-
+
