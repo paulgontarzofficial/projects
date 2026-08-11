@@ -37,7 +37,7 @@ def recieve():
             else: 
                 print(message)
         except:
-            print("Error has occurred!")
+            print("Server has not been initialized...")
             client.close()
             break
 

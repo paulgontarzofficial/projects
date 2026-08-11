@@ -3,8 +3,9 @@ import socket
 import threading
 import argparse
 
+
 parser = argparse.ArgumentParser(description='Sets the host address and host port information')
-parser.add_argument('-i', '--ip', type=str, default='127.0.0.1', help='Enter an ip')
+parser.add_argument('-i', '--ip', type=str, default='0.0.0.0', help='Enter an ip')
 parser.add_argument('-p', '--port', type=int, default=9001, help='Enter a port')
 args = parser.parse_args()
 
@@ -23,6 +24,7 @@ nicknames = []
 def broadcast(message):
     for client in clients: 
         client.send(message)
+
 
 def handle(client):
     while True: 

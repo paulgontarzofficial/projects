@@ -1,6 +1,10 @@
-- Let's try to create a time stamp to when the message was sent and received. 
-- Add a welcome message to the client showing the time at which a connection was created. 
-- Add default values for IP and Port values using argparse. 
+#GOOD Let's try to create a time stamp to when the message was sent and received. 
+#GOOD Add a welcome message to the client showing the time at which a connection was created. 
+#GOOD- Add default values for IP and Port values using argparse. 
 - Let's try to make a feature for when the server is not started, if we want to implement a sleep timer to users who are waiting to get into the chat to retry once every certain amount of seconds. 
--
+#TODO - When the server closes, the client automatically closes the connection. Let's try to make it to where it prompts the user to reconnect. 
+#TODO - Broadcast to the other users that another user has left the chat. 
+#TODO - At some point, would also like it to where users are capable of uploading and sending files to other users. 
+#TODO - Create commands that users can enter. 
+
 
