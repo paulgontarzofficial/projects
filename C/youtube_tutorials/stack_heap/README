@@ -1,0 +1,28 @@
+Stack vs. Heap
+
+The stack is ordered and all data on the stack has a fixed size. 
+for example: 
+	int = 4 bytes
+	int myarr[10]
+
+	the integer array myarr takes up a total of 40 bytes on the stack. 
+
+
+When a function is called, all the local variables for that function
+are pushed on to the stack. And when that function returns, they are 
+popped off the stack. 
+
+The heaps main purpose in life is for DYNAMIC ALLOCATION of memory. 
+- As the programmer, we can request blocks of memory on the heap of 
+	different sizes at runtime. 
+- We have a pointer variable on the stack that points back to the 
+	memory location of the heap. 
+
+malloc()
+- Used to request a block of memory on the HEAP!
+- Can create a dynamic array by creating a block of memory for the number
+	of elements required by the size of each element. 
+- Primarily uses the sizeof(type) to get the size of a type to assist with
+	calculations. 
+- Returns a pointer to the allocated memory. 
+
