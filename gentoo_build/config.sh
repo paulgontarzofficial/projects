@@ -5,14 +5,20 @@ read -p "Would you like to download gentoo iso? " user_in
 
 if [[ $user_in == "y" ]]; then
   echo "Downloading Gentoo Minimal Install"
-  curl -O https://distfiles.gentoo.org/releases/amd64/autobuilds/20261101T164556Z/install-amd64-minimal-20261101T164556Z.iso $HOME/Downloads/gentoo_amd64.iso 
+  curl https://distfiles.gentoo.org/releases/amd64/autobuilds/20261101T164556Z/install-amd64-minimal-20261101T164556Z.iso -o $HOME/Downloads/gentoo_amd64.iso
 fi
+
 
 echo "Creating Disk in $HOME/VM_Disks"
 if [[ -f $HOME/VM_Disks/gentoo_build ]]; then
   echo "qcow2 disk was found!"
 else
-  qemu-img create -f qcow2 $HOME/VM_Disks/gentoo_build 40G
+  if [[ ! -d $HOME/VM_Disks ]]; then
+    mkdir $HOME/VM_Disks 
+    qemu-img create -f qcow2 $HOME/VM_Disks/gentoo_build 40G
+  else
+    qemu-img create -f qcow2 $HOME/VM_Disks/gentoo_build 40G
+  fi
 fi
 
 echo "Creating gentoo box"

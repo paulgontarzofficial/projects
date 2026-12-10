@@ -34,10 +34,11 @@ be added later if a step needs them.
 
 1. **Downloads the ISO (optional).** Asks whether to download the Gentoo minimal
    install ISO. If you answer `y`, it downloads
-   `install-amd64-minimal-20261101T164556Z.iso` from `distfiles.gentoo.org` into
-   the current directory.
+   `install-amd64-minimal-20261101T164556Z.iso` from `distfiles.gentoo.org` and
+   saves it as `$HOME/Downloads/gentoo_amd64.iso`.
 2. **Creates the VM disk.** Checks for a qcow2 disk at `$HOME/VM_Disks/gentoo_build`.
-   If none exists, it creates a 40 GB qcow2 image there.
+   If none exists, it creates the `$HOME/VM_Disks` directory if needed, then
+   creates a 40 GB qcow2 image there.
 3. **Boots the VM.** Starts QEMU in the background with these settings:
 
    | Setting  | Value                                      |
@@ -53,10 +54,15 @@ be added later if a step needs them.
 
 ## Notes
 
-- The VM boots from `$HOME/Downloads/gentoo_amd64.iso`, but the download step
-  saves the ISO under its original name in the current directory. Move and rename
-  it, or point the `-cdrom` path at the downloaded file.
-- The `$HOME/VM_Disks` directory must exist before running the script.
+- If you skip the download step, place the ISO at `$HOME/Downloads/gentoo_amd64.iso`
+  yourself before running the script.
+- The VM boots in legacy BIOS mode (no OVMF/UEFI firmware is loaded).
+
+## Plan
+
+1. Install Gentoo manually in the VM, following the Gentoo Handbook, to learn
+   every step.
+2. Delete that install and automate the whole process from start to finish.
 
 ## Roadmap
 
